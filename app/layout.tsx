@@ -3,8 +3,8 @@ import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Maurício Costa — Desenvolvedor Frontend & Web',
-  description: 'Portfólio de Maurício António da Costa, desenvolvedor web focado em Frontend, React, Next.js e TypeScript.',
+  title: 'Maurício Costa — Arquiteto de Software & Consultor',
+  description: 'Portfólio de Maurício António da Costa, Arquiteto de Software e Consultor especializado em Java, C#, TypeScript, React, Angular e arquitetura escalável.',
   generator: 'v0.app',
   icons: {
     icon: [

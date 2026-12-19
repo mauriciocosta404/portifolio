@@ -54,16 +54,18 @@ const projects = [
 ]
 
 const skills = [
-  'React / Next.js',
+  'Java',
+  'C#',
   'TypeScript',
-  'JavaScript',
-  'Node.js',
-  'Tailwind CSS',
-  'SASS / CSS3',
-  'HTML5',
-  'APIs & Integrações',
+  'React / Angular',
+  'Next.js',
+  'DDD',
+  'Clean Architecture',
+  'CQRS',
+  'Ports & Adapters',
+  'SQL & NoSQL',
+  'Docker',
   'Git & GitHub',
-  'Figma',
 ]
 
 export default function Page() {
@@ -75,7 +77,7 @@ export default function Page() {
         <div className="hero-copy">
           <TypewriterTitle />
           <p className="hero-intro">
-            Sou Maurício Costa, desenvolvedor focado em Frontend e soluções web modernas (React, Next.js e TypeScript), transformando ideias e necessidades em produtos digitais claros, rápidos e funcionais.
+            Sou Maurício Costa, Arquiteto de Software e Consultor com 5 anos de experiência na concepção e entrega de aplicações escaláveis, seguras e de alto desempenho.
           </p>
           <div className="hero-actions">
             <a className="button button-primary" href="#projetos">Ver projetos <ArrowUpRight aria-hidden="true" /></a>
@@ -87,14 +89,14 @@ export default function Page() {
         </div>
         <div className="hero-aside" aria-label="Resumo profissional">
           <figure className="portrait-wrap">
-            <img className="portrait" src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/WhatsApp%20Image%202026-05-26%20at%2016.53.52-Ohk1Kow8NgQYNewFLrGvVeFRFW9yTb.jpeg" alt="Maurício Costa, desenvolvedor de software" />
-            <figcaption>desenvolvedor<br />frontend / web</figcaption>
+            <img className="portrait" src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/WhatsApp%20Image%202026-05-26%20at%2016.53.52-Ohk1Kow8NgQYNewFLrGvVeFRFW9yTb.jpeg" alt="Maurício Costa, arquiteto de software" />
+            <figcaption>arquiteto de software<br />&amp; consultor</figcaption>
           </figure>
           <div className="location"><MapPin aria-hidden="true" /> <span>Remoto · Aberto a projetos<br />globais</span></div>
         </div>
       </div>
 
-      <div className="ticker" aria-hidden="true"><div>DESIGN · CODE · PRODUCT <span>✦</span> DESIGN · CODE · PRODUCT <span>✦</span> DESIGN · CODE · PRODUCT <span>✦</span></div></div>
+      <div className="ticker" aria-hidden="true"><div>ARCHITECTURE · CODE · CONSULTING <span>✦</span> ARCHITECTURE · CODE · CONSULTING <span>✦</span> ARCHITECTURE · CODE · CONSULTING <span>✦</span></div></div>
 
       <section id="sobre" className="about section-container section-grid">
         <div className="section-label"><span>01</span> Sobre</div>
@@ -102,10 +104,10 @@ export default function Page() {
           <h2>Entre o problema<br />e a <em>possibilidade.</em></h2>
           <div className="about-columns">
             <p>
-              Sou desenvolvedor web ambicioso e focado no ecossistema Frontend e JavaScript/TypeScript. Gosto de compreender o contexto do negócio e construir soluções funcionais com código limpo e arquitetura sustentável.
+              Domino Java, C#, TypeScript, React e Angular, com especialização em DDD, Clean Architecture, CQRS e Ports &amp; Adapters. Tenho experiência em modelação de bases de dados relacionais e não relacionais, bem como em deployment com Docker.
             </p>
             <p>
-              Tenho experiência colaborando no desenvolvimento de plataformas digitais, portais institucionais e aplicações web (como Zelosos e Webtagger Brasil), unindo interface, boas práticas e integração de APIs.
+              Presto consultoria a clientes na definição de arquiteturas e na avaliação de soluções tecnológicas, traduzindo requisitos de negócio em soluções técnicas robustas, sustentáveis e orientadas para resultados.
             </p>
           </div>
           <div className="skills-list">{skills.map((skill) => <span key={skill}>{skill}</span>)}</div>
@@ -142,7 +144,7 @@ export default function Page() {
         <p className="eyebrow">03 / Contato</p>
         <h2>Tem uma ideia?<br /><em>Vamos construir.</em></h2>
         <p className="contact-copy">
-          Se você precisa de um desenvolvedor para o seu projeto ou time, quer modernizar uma solução ou trocar uma ideia, estou à disposição.
+          Se você precisa definir uma arquitetura, avaliar soluções tecnológicas ou modernizar uma aplicação, estou à disposição para ajudar a transformar requisitos de negócio em resultados.
         </p>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '24px', alignItems: 'center' }}>
           <a className="email-link" href="mailto:mc611641@gmail.com">

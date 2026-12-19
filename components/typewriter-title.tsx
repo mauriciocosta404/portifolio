@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react'
 
 export function TypewriterTitle() {
-  const fullText = 'Software Developer'
+  const fullText = 'Software Architect'
   const word1 = 'Software'
   const [displayText, setDisplayText] = useState('')
   const [isDeleting, setIsDeleting] = useState(false)
